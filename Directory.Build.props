@@ -1,0 +1,12 @@
+<Project>
+  <!--
+    Gemensamma inställningar för alla projekt i solutionen.
+    macOS skapar dolda "._*"-filer (AppleDouble) på exFAT/FAT-diskar.
+    De utesluts här så att de aldrig kompileras eller publiceras.
+  -->
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DefaultItemExcludes>$(DefaultItemExcludes);**/._*</DefaultItemExcludes>
+  </PropertyGroup>
+</Project>

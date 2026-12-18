@@ -1,0 +1,14 @@
+@model ErrorViewModel
+@{
+    ViewData["Title"] = "Ett fel uppstod";
+}
+
+<div class="text-center py-5">
+    <h1 class="display-6 text-danger">Något gick fel</h1>
+    <p class="lead">Ett oväntat fel inträffade. Försök igen om en stund.</p>
+    @if (Model.ShowRequestId)
+    {
+        <p class="text-muted small">Felkod: <code>@Model.RequestId</code></p>
+    }
+    <a class="btn btn-primary" asp-controller="Home" asp-action="Index">Till startsidan</a>
+</div>
